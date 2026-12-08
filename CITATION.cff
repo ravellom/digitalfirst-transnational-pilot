@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "DIGITAL FIRST transnational pilot: analysis code and results log"
+type: software
+authors:
+  - family-names: "Avello Martínez"
+    given-names: "Raidell"
+    affiliation: "GII/CITIC, Universidade da Coruña"
+version: "0.1.0"
+date-released: "2026-11-09"
+license: MIT
+# TODO: add the reference to the paper (preferred-citation) once published.
+repository-code: "https://github.com/ravellom/digitalfirst-transnational-pilot"

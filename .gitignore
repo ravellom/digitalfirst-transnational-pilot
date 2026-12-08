@@ -1,0 +1,15 @@
+# Private / unpublished inputs (participant-level data, harmonised masters, coder workbooks)
+/analysis_data/
+/masters/
+/paired_control/
+/Second_coding_C2.xlsx
+/Second_coding_C3.xlsx
+# Local build artefacts
+RESULTS.html
+style.css
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+/synthetic_data/run_log/

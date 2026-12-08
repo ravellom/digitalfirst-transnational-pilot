@@ -1,0 +1,81 @@
+== 1. Acuerdo entre los tres codificadores (27 unidades) ==
+Esperado (Python): DEMAND k12 .62 k13 .55 k23 .89 Fleiss .67 alfa .67 | INCIDENT todo 1.00 | ADAPT .47 .37 .85 Fleiss .54 alfa .55 | UNCLEAR .85 .68 .70 Fleiss .74 alfa .75
+              code n1 n2 n3  k12  k13  k23 fleiss fl_lo fl_hi kalpha unanim_pct
+       TECH_DEMAND  9  5  6 0.62 0.55 0.89   0.67  0.27  0.91   0.67         81
+     TECH_INCIDENT  8  8  8 1.00 1.00 1.00   1.00  1.00  1.00   1.00        100
+       MAJOR_ADAPT 21 14 12 0.47 0.37 0.85   0.54  0.30  0.75   0.55         67
+ MATERIALS_UNCLEAR 11 13  9 0.85 0.68 0.70   0.74  0.50  0.94   0.75         81
+(IC bootstrap por unidades, 2000 remuestreos, semilla 1, para Fleiss; en INCIDENT no hay desacuerdos)
+
+
+== 2. Unidades sin acuerdo unánime (códigos C1 / C2 / C3) ==
+TECH_DEMAND        LI-P-T05 (0/0/1), SL-P-T07 (1/0/0), SL-S-T07 (1/0/0), SP-P-T07 (1/0/0), SP-S-T07 (1/0/0)
+TECH_INCIDENT      ninguna
+MAJOR_ADAPT        FI-P-T08 (1/0/0), FI-S-T08 (1/0/0), IT-S-T04 (1/0/0), PO-P-T03 (1/0/0), PO-P-T10 (1/0/0), PO-S-T03 (1/0/0), PO-S-T10 (1/0/0), SL-P-T07 (1/1/0), SL-S-T07 (1/1/0)
+MATERIALS_UNCLEAR  FI-P-T08 (1/1/0), FI-P-T09 (0/1/0), LI-P-T05 (0/1/1), SL-P-T07 (1/1/0), SL-S-T07 (1/1/0)
+
+
+Unidades codificadas 1 (demanda / incidente / adaptación / materiales):
+C1   9 / 8 / 21 / 11   phi demanda-materiales = 0.85
+C2   5 / 8 / 14 / 13   phi demanda-materiales = 0.49
+C3   6 / 8 / 12 / 9   phi demanda-materiales = 0.57
+MAJ  5 / 8 / 14 / 12   phi demanda-materiales = 0.53
+
+== 3. Tabla 4 (un modelo por código, nivel controlado; KR p; varianza contextual explicada, %) ==
+Esperado C1 y C2: los de la ejecución anterior (UNCLEAR C1 -0.448/-0.521; C2 -0.518/-0.576). Si dos modelos no convergen aparece un aviso 'singular fit'; no se calculan intervalos de perfil.
+boundary (singular) fit: see help('isSingular')
+boundary (singular) fit: see help('isSingular')
+boundary (singular) fit: see help('isSingular')
+boundary (singular) fit: see help('isSingular')
+boundary (singular) fit: see help('isSingular')
+ coder outcome             model      b  p_KR ctx_pct
+    C1    CONF       TECH_DEMAND -0.330 0.029  34.323
+    C1    CONF     TECH_INCIDENT  0.068 0.749  -9.157
+    C1    CONF       MAJOR_ADAPT -0.488 0.021  34.491
+    C1    CONF MATERIALS_UNCLEAR -0.448 0.006  50.597
+    C1    CONF      JOINT DEMAND -0.010 0.968  47.263
+    C1    CONF     JOINT UNCLEAR -0.441 0.093  47.263
+    C1     ACT       TECH_DEMAND -0.500 0.009  35.271
+    C1     ACT     TECH_INCIDENT  0.126 0.634  -9.132
+    C1     ACT       MAJOR_ADAPT -0.623 0.019  31.317
+    C1     ACT MATERIALS_UNCLEAR -0.521 0.011  41.841
+    C1     ACT      JOINT DEMAND -0.146 0.650  39.442
+    C1     ACT     JOINT UNCLEAR -0.405 0.222  39.442
+    C2    CONF       TECH_DEMAND -0.285 0.098  18.617
+    C2    CONF     TECH_INCIDENT  0.068 0.749  -9.157
+    C2    CONF       MAJOR_ADAPT -0.214 0.289   2.873
+    C2    CONF MATERIALS_UNCLEAR -0.518 0.004  61.772
+    C2    CONF      JOINT DEMAND -0.108 0.508  59.649
+    C2    CONF     JOINT UNCLEAR -0.477 0.012  59.649
+    C2     ACT       TECH_DEMAND -0.497 0.031  25.389
+    C2     ACT     TECH_INCIDENT  0.126 0.634  -9.132
+    C2     ACT       MAJOR_ADAPT -0.175 0.454   0.336
+    C2     ACT MATERIALS_UNCLEAR -0.576 0.007  54.767
+    C2     ACT      JOINT DEMAND -0.243 0.272  56.095
+    C2     ACT     JOINT UNCLEAR -0.487 0.030  56.095
+    C3    CONF       TECH_DEMAND -0.432 0.017  27.766
+    C3    CONF     TECH_INCIDENT  0.068 0.749  -9.157
+    C3    CONF       MAJOR_ADAPT -0.185 0.302  -2.898
+    C3    CONF MATERIALS_UNCLEAR -0.500 0.003  51.152
+    C3    CONF      JOINT DEMAND -0.120 0.580  48.903
+    C3    CONF     JOINT UNCLEAR -0.428 0.053  48.903
+    C3     ACT       TECH_DEMAND -0.678 0.003  37.805
+    C3     ACT     TECH_INCIDENT  0.126 0.634  -9.132
+    C3     ACT       MAJOR_ADAPT -0.186 0.410  -2.348
+    C3     ACT MATERIALS_UNCLEAR -0.660 0.002  44.006
+    C3     ACT      JOINT DEMAND -0.349 0.198  49.462
+    C3     ACT     JOINT UNCLEAR -0.443 0.091  49.462
+   MAJ    CONF       TECH_DEMAND -0.285 0.098  18.617
+   MAJ    CONF     TECH_INCIDENT  0.068 0.749  -9.157
+   MAJ    CONF       MAJOR_ADAPT -0.214 0.289   2.873
+   MAJ    CONF MATERIALS_UNCLEAR -0.540 0.002  65.641
+   MAJ    CONF      JOINT DEMAND -0.045 0.786  63.510
+   MAJ    CONF     JOINT UNCLEAR -0.520 0.007  63.510
+   MAJ     ACT       TECH_DEMAND -0.497 0.031  25.389
+   MAJ     ACT     TECH_INCIDENT  0.126 0.634  -9.132
+   MAJ     ACT       MAJOR_ADAPT -0.175 0.454   0.336
+   MAJ     ACT MATERIALS_UNCLEAR -0.620 0.003  60.130
+   MAJ     ACT      JOINT DEMAND -0.190 0.380  60.609
+   MAJ     ACT     JOINT UNCLEAR -0.537 0.021  60.609
+Aviso:
+Model failed to converge with 1 negative eigenvalue: -2.0e+01 

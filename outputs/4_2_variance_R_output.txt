@@ -1,0 +1,48 @@
+# Console output, R 4.6.2 (2026-10-29) ucrt, x86_64-w64-mingw32; run by the author on 2026-11-08
+# Script: R/check_4_2_variance.R (labels in Spanish, as printed)
+> source("D:/ravello/03_UDC-GII/01_PROYECTOS/DIGITAL FIRST/Articulos/Transnational paper/Analysis/R/check_4_2_variance.R")
+
+================== CONF | n = 582 | unidades = 27 | países = 10 ==================
+
+-- Descomposición de varianza (Tabla 3) --
+ grand_mean var_country var_unit var_resid ICC_country ICC_unit ICC_context within_unit_share
+      4.134       0.047    0.056     0.393       0.095    0.112       0.207             0.793
+
+-- LRT componentes de varianza (mezcla chi2) --
+País  : chi2 = 3.74, p = 0.0265
+Unidad: chi2 = 19.84, p = 4.21e-06
+RLRsim exacto, país : RLRT = 3.74, p = 0.0165
+RLRsim exacto, unidad: RLRT = 19.84, p = 0.00e+00
+
+-- Secundaria vs primaria (Kenward-Roger) --
+            Estimate Std. Error     df t value Pr(>|t|)
+(Intercept)    4.268      0.116 13.175  36.876     0.00
+Secondary     -0.225      0.101 17.090  -2.226     0.04
+Varianza contextual tras controlar nivel: 0.212 
+
+================== ACT | n = 577 | unidades = 27 | países = 10 ==================
+
+-- Descomposición de varianza (Tabla 3) --
+ grand_mean var_country var_unit var_resid ICC_country ICC_unit ICC_context within_unit_share
+      3.996       0.031    0.142     0.573       0.041     0.19       0.232             0.768
+
+-- LRT componentes de varianza (mezcla chi2) --
+País  : chi2 = 0.68, p = 0.2041
+Unidad: chi2 = 41.98, p = 4.62e-11
+RLRsim exacto, país : RLRT = 0.68, p = 0.1554
+RLRsim exacto, unidad: RLRT = 41.98, p = 0.00e+00
+
+-- Secundaria vs primaria (Kenward-Roger) --
+            Estimate Std. Error     df t value Pr(>|t|)
+(Intercept)    4.198      0.139 14.517  30.134    0.000
+Secondary     -0.359      0.147 18.685  -2.450    0.024
+Varianza contextual tras controlar nivel: 0.217 
+
+Esperado (Tabla 3 del manuscrito):
+  CONF: media 4.13; var país .047 (ICC .10); unidad .056 (.11); resid .393; ICC contextual .21; sec. -0.22 (SE 0.10)
+  ACT : media 4.00; var país .031 (.04);  unidad .142 (.19); resid .573; ICC contextual .23; sec. -0.36 (SE 0.15)
+  LRT CONF país 3.74 (p=.03), unidad 19.84; LRT ACT país 0.68 (p=.20), unidad 41.98
+
+Medias brutas (4.1) frente a 'grand mean' del modelo (intercepto):
+ CONF_bruta   ACT_bruta CONF_modelo  ACT_modelo 
+       4.04        3.91        4.13        4.00 

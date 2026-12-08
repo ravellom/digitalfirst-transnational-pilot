@@ -1,0 +1,33 @@
+# Console output, R 4.6.2 (2026-10-29) ucrt, x86_64-w64-mingw32; run by the author on 2026-11-08
+# Scripts: R/check_4_1_overview.R (labels in Spanish, as printed)
+> source("D:/ravello/03_UDC-GII/01_PROYECTOS/DIGITAL FIRST/Articulos/Transnational paper/Analysis/R/check_4_1_overview.R")
+
+== Estudiantes: n con dato (esperado 582 y 577) ==
+CONF  ACT 
+ 582  577 
+
+== Media y DT globales (texto: CONF 4.04/0.70; ACT 3.91/0.84) ==
+   CONF  ACT
+M  4.04 3.91
+SD 0.70 0.84
+
+== Por nivel (texto: CONF prim 4.13 / sec 3.96; ACT prim 4.08 / sec 3.77) ==
+  CONF  ACT
+0 4.13 4.08
+1 3.96 3.77
+
+== Medias de los 8 ítems de CONF ==
+CONF_01_SCORE CONF_02_SCORE CONF_03_SCORE CONF_04_SCORE CONF_05_SCORE CONF_06_SCORE CONF_07_SCORE CONF_08_SCORE 
+         4.03          3.99          4.12          4.23          4.04          3.87          3.98          4.04 
+Más alto: CONF_04_SCORE 4.23 | más bajo: CONF_06_SCORE 3.87 
+
+== Unidades: 27 ==
+     CONF  ACT
+[1,] 3.28 2.62
+[2,] 4.84 4.84
+
+== Docentes (texto: CON 4.41, STR 4.34, PED 4.32, OPP 4.23, MAT 4.17 [DT 0.91], OUT 3.96, WEA 3.96) ==
+   T_CON T_STR T_PED T_OPP T_MAT T_OUT T_WEA
+n  45.00 45.00 45.00 45.00 45.00 45.00 45.00
+M   4.41  4.34  4.32  4.23  4.17  3.96  3.96
+SD  0.51  0.59  0.60  0.51  0.91  0.76  0.58

@@ -1,0 +1,49 @@
+== 1. Acuerdo entre codificadores (27 unidades) ==
+Esperado (Python): DEMAND kappa .62, acuerdo 85%; INCIDENT 1.00, 100%; ADAPT .47, 74%; UNCLEAR .85, 93%
+              code n1 n2 kappa kappa_lo kappa_hi agreement PABAK  AC1
+       TECH_DEMAND  9  5  0.62     0.27     0.91      0.85  0.70 0.76
+     TECH_INCIDENT  8  8  1.00     1.00     1.00      1.00  1.00 1.00
+       MAJOR_ADAPT 21 14  0.47     0.18     0.75      0.74  0.48 0.52
+ MATERIALS_UNCLEAR 11 13  0.85     0.63     1.00      0.93  0.85 0.85
+(n1, n2 = unidades codificadas 1 por el primer y el segundo codificador; IC bootstrap por unidades, 2000 remuestreos, semilla 1; en INCIDENT el IC es degenerado porque no hay desacuerdos)
+
+
+== 2. Desacuerdos (codificador 1 / codificador 2) ==
+TECH_DEMAND        SL-P-T07 (1/0), SL-S-T07 (1/0), SP-P-T07 (1/0), SP-S-T07 (1/0)
+TECH_INCIDENT      ninguno
+MAJOR_ADAPT        FI-P-T08 (1/0), FI-S-T08 (1/0), IT-S-T04 (1/0), PO-P-T03 (1/0), PO-P-T10 (1/0), PO-S-T03 (1/0), PO-S-T10 (1/0)
+MATERIALS_UNCLEAR  FI-P-T09 (0/1), LI-P-T05 (0/1)
+
+
+== 3. Tabla 4 con los códigos de cada codificador (un modelo por código, nivel controlado; KR p; varianza contextual explicada, %) ==
+Esperado con el codificador 1: UNCLEAR -0.45 / -0.52 (51% / 42%); DEMAND -0.33 / -0.50; INCIDENT 0.07 / 0.13; ADAPT -0.49 / -0.62
+(5 avisos "boundary (singular) fit")
+  coder outcome             model      b  p_KR ctx_pct
+ coder1    CONF       TECH_DEMAND -0.330 0.029  34.323
+ coder1    CONF     TECH_INCIDENT  0.068 0.749  -9.157
+ coder1    CONF       MAJOR_ADAPT -0.488 0.021  34.491
+ coder1    CONF MATERIALS_UNCLEAR -0.448 0.006  50.597
+ coder1    CONF      JOINT DEMAND -0.010 0.968  47.263
+ coder1    CONF     JOINT UNCLEAR -0.441 0.093  47.263
+ coder1     ACT       TECH_DEMAND -0.500 0.009  35.271
+ coder1     ACT     TECH_INCIDENT  0.126 0.634  -9.132
+ coder1     ACT       MAJOR_ADAPT -0.623 0.019  31.317
+ coder1     ACT MATERIALS_UNCLEAR -0.521 0.011  41.841
+ coder1     ACT      JOINT DEMAND -0.146 0.650  39.442
+ coder1     ACT     JOINT UNCLEAR -0.405 0.222  39.442
+ coder2    CONF       TECH_DEMAND -0.285 0.098  18.617
+ coder2    CONF     TECH_INCIDENT  0.068 0.749  -9.157
+ coder2    CONF       MAJOR_ADAPT -0.214 0.289   2.873
+ coder2    CONF MATERIALS_UNCLEAR -0.518 0.004  61.772
+ coder2    CONF      JOINT DEMAND -0.108 0.508  59.649
+ coder2    CONF     JOINT UNCLEAR -0.477 0.012  59.649
+ coder2     ACT       TECH_DEMAND -0.497 0.031  25.389
+ coder2     ACT     TECH_INCIDENT  0.126 0.634  -9.132
+ coder2     ACT       MAJOR_ADAPT -0.175 0.454   0.336
+ coder2     ACT MATERIALS_UNCLEAR -0.576 0.007  54.767
+ coder2     ACT      JOINT DEMAND -0.243 0.272  56.095
+ coder2     ACT     JOINT UNCLEAR -0.487 0.030  56.095
+
+Unidades codificadas 1 (demanda / incidente / adaptación / materiales): coder1 9 8 21 11 | coder2 5 8 14 13
+Correlación phi demanda-materiales: coder1 0.85  coder2 0.49
+Aviso: Model failed to converge with 1 negative eigenvalue: -2.0e+01

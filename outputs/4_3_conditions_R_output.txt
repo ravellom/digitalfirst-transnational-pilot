@@ -1,0 +1,112 @@
+# Console output, R 4.6.2 (2026-10-29) ucrt; run by the author on 2026-11-09
+# Script: R/check_4_3_conditions.R (labels in Spanish, as printed). 18 warnings ("boundary (singular) fit") occurred; see notes in RESULTS.md.
+== Unidades codificadas 1 (esperado: 9, 8, 21, 11 de 27) ==
+      TECH_DEMAND     TECH_INCIDENT       MAJOR_ADAPT MATERIALS_UNCLEAR 
+                9                 8                21                11 
+Unidades: 27 
+
+== TECH_DEMAND x MATERIALS_UNCLEAR (esperado: 16/2 y 0/9) ==
+           MATERIALS_UNCLEAR
+TECH_DEMAND  0  1
+          0 16  2
+          1  0  9
+phi (esperado .85): 0.85 
+
+Unidades con MATERIALS_UNCLEAR=1 y TECH_DEMAND=0:
+[1] "SP-P-T04" "SP-S-T04"
+
+MAJOR_ADAPT = 0 en:
+[1] "CR-P-T03" "CR-P-T10" "CR-S-T03" "CR-S-T10" "CY-S-T01" "FI-P-T09"
+
+================ TABLA 4 ================
+
+##### CONF #####
+
+--- TECH_DEMAND --- varianza contextual explicada (vs solo nivel): 34 %
+      b ci_lo ci_hi p_KR
+1 -0.33 -0.61 -0.04 0.03
+
+--- TECH_INCIDENT --- varianza contextual explicada (vs solo nivel): -9 %
+     b ci_lo ci_hi p_KR
+1 0.07  -0.3  0.44 0.75
+
+--- MAJOR_ADAPT --- varianza contextual explicada (vs solo nivel): 34 %
+      b ci_lo ci_hi p_KR
+1 -0.49 -0.82 -0.15 0.02
+
+--- MATERIALS_UNCLEAR --- varianza contextual explicada (vs solo nivel): 51 %
+      b ci_lo ci_hi p_KR
+1 -0.45 -0.67 -0.21 0.01
+
+--- TECH_DEMAND + MATERIALS_UNCLEAR --- varianza contextual explicada (vs solo nivel): 47 %
+                      b ci_lo ci_hi p_KR
+TECH_DEMAND       -0.01 -0.40  0.38 0.97
+MATERIALS_UNCLEAR -0.44 -0.83 -0.05 0.09
+
+##### ACT #####
+
+--- TECH_DEMAND --- varianza contextual explicada (vs solo nivel): 35 %
+     b ci_lo ci_hi p_KR
+1 -0.5 -0.79 -0.18 0.01
+
+--- TECH_INCIDENT --- varianza contextual explicada (vs solo nivel): -9 %
+     b ci_lo ci_hi p_KR
+1 0.13 -0.33  0.61 0.63
+
+--- MAJOR_ADAPT --- varianza contextual explicada (vs solo nivel): 31 %
+      b ci_lo ci_hi p_KR
+1 -0.62 -1.05 -0.22 0.02
+
+--- MATERIALS_UNCLEAR --- varianza contextual explicada (vs solo nivel): 42 %
+      b ci_lo ci_hi p_KR
+1 -0.52 -0.79 -0.25 0.01
+
+--- TECH_DEMAND + MATERIALS_UNCLEAR --- varianza contextual explicada (vs solo nivel): 39 %
+                      b ci_lo ci_hi p_KR
+TECH_DEMAND       -0.15 -0.65  0.36 0.65
+MATERIALS_UNCLEAR -0.40 -0.89  0.08 0.22
+
+================ LEAVE-ONE-COUNTRY-OUT: rango del coeficiente ================
+TECH_DEMAND        CONF min -0.43  max -0.18   (menor |b| al excluir: Finland)
+TECH_DEMAND        ACT  min -0.62  max -0.28   (menor |b| al excluir: Finland)
+TECH_INCIDENT      CONF min 0.02  max 0.11   (menor |b| al excluir: Finland)
+TECH_INCIDENT      ACT  min 0.02  max 0.18   (menor |b| al excluir: Lithuania)
+MAJOR_ADAPT        CONF min -0.53  max -0.45   (menor |b| al excluir: Spain)
+MAJOR_ADAPT        ACT  min -0.70  max -0.53   (menor |b| al excluir: Finland)
+MATERIALS_UNCLEAR  CONF min -0.56  max -0.36   (menor |b| al excluir: Croatia)
+MATERIALS_UNCLEAR  ACT  min -0.67  max -0.41   (menor |b| al excluir: Finland)
+
+TECH_DEMAND sin Finlandia:
+CONF -0.18 
+ACT -0.28 
+
+================ SIN LA UNIDAD FI-S-T08 ==============
+CONF MATERIALS_UNCLEAR  b = -0.37 [-0.61, -0.09]
+CONF TECH_DEMAND        b = -0.20 [-0.50, 0.06]
+ACT  MATERIALS_UNCLEAR  b = -0.43 [-0.67, -0.15]
+ACT  TECH_DEMAND        b = -0.33 [-0.65, 0.00]
+
+================ INTERACCIÓN DEMAND x NIVEL ================
+CONF : b = -0.04  IC perfil [ -0.51 , 0.4 ]
+ACT : b = -0.15  IC perfil [ -0.73 , 0.43 ]
+
+================ VARIANZA CONTEXTUAL RESIDUAL ================
+CONF : contextual = 12 % | ICC país = 0.02 | ICC unidad = 0.1 
+ACT : contextual = 14 % | ICC país = 0 | ICC unidad = 0.14 
+
+================ VALORACIONES DOCENTES POR UNIDAD ================
+CONF T_WEA_z  b =   0.07  p_KR = 0.278
+CONF T_MAT_z  b =   0.08  p_KR = 0.253
+CONF T_OUT_z  b =   0.06  p_KR = 0.340
+ACT  T_WEA_z  b =   0.11  p_KR = 0.153
+ACT  T_MAT_z  b =   0.08  p_KR = 0.365
+ACT  T_OUT_z  b =   0.11  p_KR = 0.141
+
+Spearman a nivel de unidad, T_MAT con CONF (esperado .59): 0.6 
+Spearman a nivel de unidad, T_MAT con ACT: 0.49 
+
+# sessionInfo()
+R version 4.6.2 (2026-10-29 ucrt); Platform: x86_64-w64-mingw32/x64; Running under: Windows 11 x64 (build 26300)
+locale: Spanish_Latin America.utf8; time zone: Europe/Madrid
+attached packages: lmerTest 3.2-1, lme4 2.1-0, Matrix 1.7-6
+loaded via namespace (selection): pbkrtest 0.5.5, RLRsim 3.1-9, nlme 3.1-171, nloptr 2.2.1, minqa 1.2.8, boot 1.3-32, MASS 7.3-66, mgcv 1.9-4, reformulas 0.4.4, numDeriv 2016.8-1.1, Rcpp 1.1.2

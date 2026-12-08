@@ -1,0 +1,28 @@
+# Console output of R/check_4_3_diagnostics.R, run by the author on 2026-11-09 (R 4.6.2; lme4 2.1.0; lmerTest 3.2.1)
+lme4 2.1.0 | lmerTest 3.2.1 
+
+A. MAJOR_ADAPT, CONF, varianza contextual explicada: 34.49 %
+
+B. TECH_DEMAND, ACT
+boundary (singular) fit: see help('isSingular')
+¿Ajuste singular?  TRUE | ¿modelo solo nivel singular?  FALSE 
+       grp   vcov
+1     Unit 0.1030
+2  Country 0.0000
+3 Residual 0.5724
+optimizer bobyqa       TECH_DEMAND IC perfil [-0.791, -0.176]
+optimizer Nelder_Mead  TECH_DEMAND IC perfil [-0.791, -0.176]
+IC bootstrap paramétrico (500) TECH_DEMAND [-0.788, -0.202]
+
+C. Sin FI-S-T08, IC de perfil con 3 decimales
+CONF MATERIALS_UNCLEAR  b = -0.365 [-0.611, -0.085]
+CONF TECH_DEMAND        b = -0.201 [-0.497, 0.064]
+ACT  MATERIALS_UNCLEAR  b = -0.428 [-0.670, -0.147]
+ACT  TECH_DEMAND        b = -0.326 [-0.650, 0.000]
+
+D. Spearman unidad (sin redondear T_MAT)
+Unidades sin T_MAT: FI-S-T08 | unidades con dato: 26 
+rho T_MAT-CONF: 0.5966 | rho T_MAT-ACT: 0.4852 
+Valores distintos de T_MAT: 17 
+
+Avisos: Model failed to converge with 1 negative eigenvalue: -2.0e+01; 'oldNames' is deprecated (use 'signames'), repeated.

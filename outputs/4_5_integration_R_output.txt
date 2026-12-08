@@ -1,0 +1,138 @@
+== 1. Tabla 5, columna cuantitativa (estimación, varianza contextual explicada) ==
+Esperado: Unclear materials -0.45 / -0.52, 51% / 42%; Technical demand -0.33 / -0.50; Technical incident 0.07 / 0.13 (sin asociación)
+boundary (singular) fit: see help('isSingular')
+boundary (singular) fit: see help('isSingular')
+ outcome              code      b  p_KR ctx_expl_pct
+    CONF MATERIALS_UNCLEAR -0.448 0.006       50.597
+    CONF       TECH_DEMAND -0.330 0.029       34.323
+    CONF     TECH_INCIDENT  0.068 0.749       -9.157
+     ACT MATERIALS_UNCLEAR -0.521 0.011       41.841
+     ACT       TECH_DEMAND -0.500 0.009       35.271
+     ACT     TECH_INCIDENT  0.126 0.634       -9.132
+
+
+== 2. Medias por unidad (CONF = confianza; ACT = valoración de actividades y materiales) ==
+        Unit   Country     Level   Topic Prog  n CONF  ACT TECH_DEMAND TECH_INCIDENT MAJOR_ADAPT MATERIALS_UNCLEAR
+    CR-P-T10   Croatia   Primary     T10    0 21 4.83 4.84           0             0           0                 0
+    CR-P-T03   Croatia   Primary     T03    0 16 4.84 4.76           0             0           0                 0
+    FI-P-T09   Finland   Primary     T09    0  9 4.39 4.48           0             0           0                 0
+    CR-S-T10   Croatia Secondary     T10    0  8 4.28 4.46           0             0           0                 0
+    PO-P-T10  Portugal   Primary     T10    0 15 4.28 4.40           0             1           1                 0
+    CY-S-T01    Cyprus Secondary     T01    0 10 4.41 4.37           0             0           0                 0
+    LI-P-T08 Lithuania   Primary     T08    1  8 4.33 4.37           1             1           1                 1
+    BU-P-T01  Bulgaria   Primary     T01    0 10 4.29 4.36           0             0           1                 0
+ GR-S-T02T06    Greece Secondary T02;T06    0 20 4.41 4.35           0             0           1                 0
+    PO-P-T03  Portugal   Primary     T03    0 31 4.24 4.22           0             1           1                 0
+    PO-S-T10  Portugal Secondary     T10    0 11 4.18 4.22           0             1           1                 0
+    BU-S-T09  Bulgaria Secondary     T09    0 10 4.48 4.06           0             0           1                 0
+    SL-S-T07  Slovenia Secondary     T07    1 10 3.99 3.97           1             0           1                 1
+    CR-S-T03   Croatia Secondary     T03    0 35 4.27 3.89           0             0           0                 0
+    IT-S-T06     Italy Secondary     T06    0 12 4.10 3.89           0             1           1                 0
+    FI-P-T08   Finland   Primary     T08    1 12 4.11 3.88           1             0           1                 1
+    IT-S-T04     Italy Secondary     T04    0 11 4.41 3.88           0             1           1                 0
+    SL-P-T07  Slovenia   Primary     T07    1 46 3.96 3.88           1             0           1                 1
+    SP-P-T04     Spain   Primary     T04    0 18 3.89 3.83           0             0           1                 1
+    SP-P-T07     Spain   Primary     T07    1 25 3.70 3.83           1             0           1                 1
+    SP-S-T04     Spain Secondary     T04    0 59 3.80 3.76           0             0           1                 1
+    LI-P-T05 Lithuania   Primary     T05    1 34 3.89 3.65           0             0           1                 0
+    LI-S-T08 Lithuania Secondary     T08    1 43 3.73 3.60           1             1           1                 1
+    PO-S-T03  Portugal Secondary     T03    0 30 3.69 3.57           0             1           1                 0
+    SP-S-T07     Spain Secondary     T07    1 52 3.88 3.57           1             0           1                 1
+    SL-P-T05  Slovenia   Primary     T05    1 20 3.79 3.53           1             0           1                 1
+    FI-S-T08   Finland Secondary     T08    1 13 3.28 2.62           1             0           1                 1
+
+Media global (estudiantes): CONF 4.04  ACT 3.91 
+Esperado: unidad croata de ciudadanía, primaria, ACT 4,84 (la más alta); unidad finlandesa de secundaria FI-S-T08, ACT 2,62 (la más baja)
+
+-- Medias por país (media de estudiantes), para 'Chipre y Croacia entre las más altas' --
+   Country CONF  ACT rank_CONF rank_ACT
+    Cyprus 4.41 4.37         2        1
+   Croatia 4.53 4.37         1        2
+    Greece 4.41 4.35         3        3
+  Bulgaria 4.38 4.21         4        4
+  Portugal 4.05 4.03         6        5
+     Italy 4.25 3.89         5        6
+  Slovenia 3.92 3.80         7        7
+     Spain 3.82 3.71        10        8
+ Lithuania 3.85 3.69         9        9
+   Finland 3.87 3.56         8       10
+
+-- Unidades españolas con materiales poco claros y sin demanda técnica (esperado: las de alfabetización mediática; ratings por debajo de la media) --
+     Unit Topic Prog  n CONF  ACT MATERIALS_UNCLEAR TECH_DEMAND
+ SP-P-T04   T04    0 18 3.89 3.83                 1           0
+ SP-P-T07   T07    1 25 3.70 3.83                 1           1
+ SP-S-T04   T04    0 59 3.80 3.76                 1           0
+ SP-S-T07   T07    1 52 3.88 3.57                 1           1
+
+-- Incidentes técnicos por país y su media frente al resto (esperado: Portugal e Italia sin puntuaciones menores) --
+     Unit   Country  n CONF  ACT
+ IT-S-T04     Italy 11 4.41 3.88
+ IT-S-T06     Italy 12 4.10 3.89
+ LI-P-T08 Lithuania  8 4.33 4.37
+ LI-S-T08 Lithuania 43 3.73 3.60
+ PO-P-T03  Portugal 31 4.24 4.22
+ PO-P-T10  Portugal 15 4.28 4.40
+ PO-S-T03  Portugal 30 3.69 3.57
+ PO-S-T10  Portugal 11 4.18 4.22
+Unidades con incidente: media CONF 4.12  ACT 4.02 | sin incidente: CONF 4.13  ACT 4 (medias de unidades, sin ponderar)
+     Unit  Country TECH_INCIDENT CONF  ACT
+ IT-S-T04    Italy             1 4.41 3.88
+ IT-S-T06    Italy             1 4.10 3.89
+ PO-P-T03 Portugal             1 4.24 4.22
+ PO-P-T10 Portugal             1 4.28 4.40
+ PO-S-T03 Portugal             1 3.69 3.57
+ PO-S-T10 Portugal             1 4.18 4.22
+
+-- Implementación sin cambios (MAJOR_ADAPT = 0) y sus ratings (esperado: Chipre y Croacia entre los más altos) --
+     Unit Country CONF  ACT
+ CR-P-T03 Croatia 4.84 4.76
+ CR-P-T10 Croatia 4.83 4.84
+ CR-S-T03 Croatia 4.27 3.89
+ CR-S-T10 Croatia 4.28 4.46
+ CY-S-T01  Cyprus 4.41 4.37
+ FI-P-T09 Finland 4.39 4.48
+
+
+== 3. Citas textuales del manuscrito (países citados entre paréntesis) ==
+OK   "fully implemented with minor pedagogical enhancements"  citado de Croatia; encontrado en: Croatia
+OK   "difficult to master within the allocated time"  citado de Finland; encontrado en: Finland
+OK   "lacked clarity and therefore required adaptation"  citado de Finland; encontrado en: Finland
+REVISAR "barriers were not technical but pedagogical and organisational"  citado de Finland; encontrado en: ninguno
+      parecido: taken together, the findings suggest that the main barriers to implementation were not technical but pedagogical and organisational. 
+OK   "too many activities for four 45-minute sessions"  citado de Spain; encontrado en: Spain
+OK   "many tasks to complete in just 50 minutes"  citado de Portugal; encontrado en: Portugal
+
+-- Afirmaciones del texto sobre los informes: palabras clave por país (comprobar leyendo el contexto si hace falta) --
+Italy : block=0  firewall=0  platform=4 
+Portugal : obsolete=3  outdated=0  connectivity=0  internet=6 
+Finland : microsoft=1  login=1  minecraft=8  did not complete=0  not complete=0  pedagog=6 
+Spain : pedagog=12  organisational=0  organizational=0  prepare=2 
+
+
+== 4. Fragmentos de Evidence (campo de codificación) que no aparecen literalmente en el informe del país ==
+REVISAR FI-P-T09 (Finland): "T09 received consistently positive feedback"
+REVISAR SP-S-T07 (Spain): "did not seem accessible to me within the proposed tools"
+Fragmentos comprobados: 52; no encontrados literalmente: 2
+
+
+== 5. Presión de tiempo: coincidencias por país (esperado: informada en 9 de 10 países; orientativo) ==
+          timprssr tmcnstrn limitdtm ntenghtm insffcnt lackoftm shorttim tmnyactv tlittltm moretime tight wthnthat in just n(hv|)et
+Bulgaria         0        0        0        0        0        0        0        0        0        0     0        0       0        0
+Croatia          0        1        2        0        1        0        0        0        0        7     0        0       0        0
+Cyprus           0        0        0        0        0        0        0        0        0        0     0        0       0        0
+Finland          0        1        1        0        1        0        0        0        0        3     0        1       0        0
+Greece           0        1        0        0        0        0        0        0        0        0     0        0       0        0
+Italy            0        0        0        0        0        0        0        0        0        1     0        0       0        0
+Lithuania        0        0        0        0        0        0        0        0        0        4     0        0       0        0
+Portugal         0        0        0        0        0        1        0        0        0        6     0        0       1        0
+Slovenia         0        3        0        0        0        0        0        0        0        3     0        0       0        0
+Spain            0        2        0        0        0        0        0        1        0        2     0        0       0        0
+
+Total de coincidencias por país:
+  Croatia  Portugal   Finland  Slovenia     Spain Lithuania    Greece     Italy  Bulgaria    Cyprus 
+       11         8         7         6         5         4         1         1         0         0 
+Países sin ninguna coincidencia: Bulgaria, Cyprus 
+(El recuento 'nueve de diez' requiere lectura manual: este conteo solo señala qué informe revisar.)
+Aviso:
+Model failed to converge with 1 negative eigenvalue: -2.0e+01 
+> 

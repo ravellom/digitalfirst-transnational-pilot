@@ -1,0 +1,36 @@
+# Console output of R/check_4_3_group_and_length.R, run by the author on 2026-11-09 (R 4.6.2; lme4 2.1.0)
+== Subconjunto con grupo (esperado: 274 estudiantes, 7 países, 21 grupos, 17 unidades) ==
+estudiantes      paises      grupos    unidades 
+        274           7          21          17 
+
+##### CONF | n = 274 #####
+ICC 4 niveles:  Group_ID     Unit  Country Residual 
+   0.198    0.092    0.074    0.636 
+ICC 3 niveles (mismo subconjunto):     Unit  Country Residual 
+   0.239    0.062    0.699 
+boundary (singular) fit: see help('isSingular')
+MATERIALS_UNCLEAR, 4 niveles: b = -0.63  IC perfil [ -1.12 , -0.14 ]  ¿singular?  TRUE 
+
+##### ACT | n = 274 #####
+ICC 4 niveles:  Group_ID     Unit  Country Residual 
+   0.297    0.109    0.032    0.561 
+ICC 3 niveles (mismo subconjunto):     Unit  Country Residual 
+   0.347    0.026    0.626 
+boundary (singular) fit: see help('isSingular')
+MATERIALS_UNCLEAR, 4 niveles: b = -1.02  IC perfil [ -1.59 , -0.45 ]  ¿singular?  TRUE 
+
+Unidades con MATERIALS_UNCLEAR=1 en este subconjunto: FI-P-T08 FI-S-T08 
+
+== Palabras por informe (version del script sin espacios duros U+00A0; Croacia y Finlandia salen 22 y 17 palabras por debajo) ==
+   Cyprus  Bulgaria    Greece     Italy   Finland  Slovenia Lithuania     Spain  Portugal   Croatia 
+      825       961      1101      2006      2738      2929      3687      4128      4642      4901 
+
+Media de palabras del informe de la unidad, según el código
+TECH_DEMAND : código 0 = 3373 | código 1 = 3321 
+TECH_INCIDENT : código 0 = 3192 | código 1 = 3744 
+MAJOR_ADAPT : código 0 = 3861 | código 1 = 3211 
+MATERIALS_UNCLEAR : código 0 = 3279 | código 1 = 3468 
+
+Proporción de unidades con algún código = 1, por país
+       BU        CR        CY        FI        GR        IT        LI        PO        SL        SP 
+1.0000000 0.0000000 0.0000000 0.6666667 1.0000000 1.0000000 1.0000000 1.0000000 1.0000000 1.0000000 

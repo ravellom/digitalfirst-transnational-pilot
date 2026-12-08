@@ -1,0 +1,72 @@
+== 1. Consistencia interna, casos completos (esperado: CONF alfa .89 / omega .89 en ambos niveles; ACT alfa .93 primaria, .92 secundaria; omega .93 y .92) ==
+     Level Scale items n_complete alpha alpha_lo alpha_hi omega min_load max_load
+   Primary  CONF     8        258 0.889    0.848    0.917 0.891    0.646    0.785
+   Primary   ACT     7        250 0.928    0.899    0.947 0.928    0.717    0.851
+ Secondary  CONF     8        315 0.890    0.861    0.913 0.891    0.651    0.748
+ Secondary   ACT     7        311 0.917    0.893    0.936 0.917    0.709    0.816
+Esperado (Python, casos completos): Primary CONF n=258 alfa .889 omega .891; ACT n=250 .928/.928; Secondary CONF n=315 .890/.891; ACT n=311 .917/.917
+
+
+== 2. Índices de función: correlación entre los dos ítems y Spearman-Brown ==
+Esperado (pre y post juntos): INT n=40 r=-.09 SB=-.19 (solo Grecia); REG n=228 r=.65 SB=.79; REP n=303 r=.29 SB=.45; HEU n=215 r=.13 SB=.22; IMA n=487 r=.57 SB=.73; INS n=43 r=.62 SB=.77; PER (3 ítems, sin Chipre) n=20 alfa=.92
+-/                                                                                                                                                                                                                                          /                                                                                                                                                                                                                                          -                                                                                                                                                                                                                                          -/                                                                                                                                                                                                                                          /                                                                                                                                                                                                                                          -                                                                                                                                                                                                                                          -/                                                                                                                                                                                                                                          /                                                                                                                                                                                                                                          -                                                                                                                                                                                                                                          -/                                                                                                                                                                                                                                          /                                                                                                                                                                                                                                          -                                                                                                                                                                                                                                          
+-- Pre y post juntos (como en el texto) --
+ Function   n     r    SB
+      INT  40 -0.09 -0.19
+      REG 228  0.65  0.79
+      REP 303  0.29  0.45
+      HEU 215  0.13  0.22
+      IMA 487  0.57  0.73
+      INS  43  0.62  0.77
+
+-- Por oleada --
+ Wave Function   n     r    SB
+  Pre      INT  20 -0.32 -0.92
+  Pre      REG 116  0.56  0.72
+  Pre      REP 165  0.19  0.32
+  Pre      HEU 129  0.11  0.20
+  Pre      IMA 283  0.54  0.70
+  Pre      INS  24  0.83  0.91
+ Post      INT  20  0.01  0.02
+ Post      REG 112  0.78  0.88
+ Post      REP 138  0.36  0.53
+ Post      HEU  86  0.15  0.26
+ Post      IMA 204  0.61  0.76
+ Post      INS  19  0.28  0.43
+
+PER (3 ítems, sin Chipre): n = 20  alfa = 0.92 
+Nota: las filas de Grecia entran dos veces (pre y post del mismo estudiante), así que la correlación pooled no es independiente.
+
+
+== 3. Registros analíticos (esperado: 757 pre / 599 post de función; 582 / 577 con confianza / valoración) ==
+Wave
+Post  Pre 
+ 599  757 
+Estudiantes con CONF: 582  con ACT: 577  (registros post: 589 )
+Registros de función por función y oleada:
+     
+      Post Pre
+  HEU   86 129
+  IMA  204 283
+  INS   19  24
+  INT   20  20
+  PER   20  20
+  REG  112 116
+  REP  138 165
+
+
+== 4. Vinculación (esperado: 159 estudiantes vinculados = España 129 + Grecia 20 + Chipre 10; 157 con datos completos) ==
+Filas (estudiante x función) por país:
+
+Cyprus Greece  Spain 
+    10     40    129 
+Columnas de identificador detectadas: Pair ID, Pre record ID, Post record ID, Paired change 
+Estudiantes vinculados (Grecia = filas/2 por dos funciones):  España 129  Grecia 20  Chipre 10  Total 159 
+Include main = 1 por país (estudiante x función):
+        inc
+           0   1
+  Cyprus   0  10
+  Greece   0  40
+  Spain    2 127
+Estudiantes con datos completos en al menos una función (Grecia: 20; esperado en total 157): 157 
+> 
